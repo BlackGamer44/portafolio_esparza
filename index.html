@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portafolio profesional de José Angel Esparza Gonzalez — Ingeniería en Desarrollo y Gestión de Software" />
+  <title>José Angel Esparza | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#inicio" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">JE</span>
+        <span class="brand-text">José Esparza</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#inicio" data-i18n="nav.home">Inicio</a>
+        <a href="#acerca" data-i18n="nav.about">Acerca de mí</a>
+        <a href="#formacion" data-i18n="nav.education">Formación</a>
+        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+        <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+        <a href="#tecnologias" data-i18n="nav.tech">Tecnologías</a>
+        <a href="#portafolio" data-i18n="nav.portfolio">Portafolio</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="lang-toggle" aria-label="Cambiar idioma">ES</button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema" title="Tema">
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Inicio -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Portafolio profesional</p>
+          <h1>José Angel<br /><em>Esparza Gonzalez</em></h1>
+          <p class="lead" data-i18n="hero.lead">
+            Técnico Superior Universitario egresado y estudiante de Ingeniería en Desarrollo y Gestión de Software.
+            Construyo sistemas web y aplicaciones con enfoque práctico y resolución de problemas.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#portafolio" data-i18n="hero.ctaProjects">Ver proyectos</a>
+            <a class="btn btn-ghost" href="#contacto" data-i18n="hero.ctaContact">Contactar</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img
+            src="assets/fotos/foto-profesional.png"
+            alt="Fotografía profesional de José Angel Esparza Gonzalez"
+            width="480"
+            height="600"
+            onerror="this.style.display='none'; this.nextElementSibling.hidden=false;"
+          />
+          <div class="photo-placeholder" hidden>
+            <span data-i18n="photo.pending">Foto profesional pendiente</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Acerca de mí -->
+    <section class="section" id="acerca">
+      <div class="section-head">
+        <h2 data-i18n="about.title">Acerca de mí</h2>
+        <p data-i18n="about.sub">Perfil profesional y enfoque</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-i18n="about.p1">
+            Soy egresado del Técnico Superior Universitario en Tecnologías de la Información
+            (Desarrollo de Software Multiplataforma) y actualmente curso la Ingeniería en
+            Desarrollo y Gestión de Software en la Universidad Tecnológica del Norte de Coahuila.
+            Me interesa crear soluciones reales: sistemas web, apps móviles y herramientas de gestión.
+          </p>
+          <p data-i18n="about.p2">
+            Cuento con capacidades de solución de problemas, actitud proactiva y experiencia laboral
+            en entornos industriales y de atención al cliente. Disfruto escuchar música y leer.
+          </p>
+          <ul class="about-meta">
+            <li><strong data-i18n="about.locationLabel">Ubicación</strong> <span>Piedras Negras, Coahuila</span></li>
+            <li><strong data-i18n="about.ageLabel">Edad</strong> <span data-i18n="about.age">26 años</span></li>
+            <li><strong data-i18n="about.hobbiesLabel">Intereses</strong> <span data-i18n="about.hobbies">Música y lectura</span></li>
+          </ul>
+        </div>
+        <aside class="about-card">
+          <h3 data-i18n="about.highlightTitle">Enfoque</h3>
+          <p data-i18n="about.highlight">
+            Desarrollo multiplataforma, bases de datos, IoT y aplicaciones orientadas a procesos
+            administrativos y operativos.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Formación -->
+    <section class="section section-alt" id="formacion">
+      <div class="section-head">
+        <h2 data-i18n="edu.title">Formación académica</h2>
+        <p data-i18n="edu.sub">Trayectoria educativa</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="timeline-date"><span data-i18n="edu.present">Actual</span></span>
+          <h3 data-i18n="edu.ing.title">Universidad Tecnológica del Norte de Coahuila</h3>
+          <p data-i18n="edu.ing.desc">Ingeniería en Desarrollo y Gestión de Software (en curso).</p>
+        </li>
+        <li>
+          <span class="timeline-date">2023 — <span data-i18n="edu.completed">Concluido</span></span>
+          <h3 data-i18n="edu.tsu.title">Universidad Tecnológica del Norte de Coahuila</h3>
+          <p data-i18n="edu.tsu.desc">Técnico Superior Universitario — Tecnologías de la Información, Desarrollo de Software Multiplataforma.</p>
+        </li>
+        <li>
+          <span class="timeline-date">2015 — 2018</span>
+          <h3 data-i18n="edu.cbtis.title">CBTIS No. 34</h3>
+          <p data-i18n="edu.cbtis.desc">Bachillerato tecnológico — Administración de Recursos Humanos.</p>
+        </li>
+        <li>
+          <span class="timeline-date">2012 — 2015</span>
+          <h3 data-i18n="edu.sec.title">Secundaria Benito Juárez</h3>
+          <p data-i18n="edu.sec.desc">Taller: Mecánica Automotriz.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="section" id="habilidades">
+      <div class="section-head">
+        <h2 data-i18n="skills.title">Habilidades técnicas</h2>
+        <p data-i18n="skills.sub">Herramientas y competencias</p>
+      </div>
+      <ul class="skill-grid">
+        <li>Microsoft Word</li>
+        <li>Microsoft Excel</li>
+        <li>Microsoft PowerPoint</li>
+        <li>Android Studio</li>
+        <li>Arduino IDE</li>
+        <li data-i18n="skills.iot">Desarrollo de aplicaciones IoT</li>
+        <li data-i18n="skills.db">Desarrollo de bases de datos</li>
+        <li data-i18n="skills.proactive">Proactividad</li>
+        <li data-i18n="skills.problem">Solución de problemas</li>
+      </ul>
+    </section>
+
+    <!-- Experiencia -->
+    <section class="section section-alt" id="experiencia">
+      <div class="section-head">
+        <h2 data-i18n="exp.title">Experiencia laboral</h2>
+        <p data-i18n="exp.sub">Historial profesional</p>
+      </div>
+      <div class="exp-list">
+        <article class="exp-card">
+          <header>
+            <h3>Lear Corporation</h3>
+            <span class="exp-role" data-i18n="exp.lear.role1">Operador</span>
+            <time>2020 — 2023</time>
+          </header>
+          <p data-i18n="exp.lear.d1">Soldadura, ensamble de piezas y verificación de partes.</p>
+          <header class="exp-sub">
+            <span class="exp-role" data-i18n="exp.lear.role2">Calidad</span>
+            <time>May 2021 — Jul 2021</time>
+          </header>
+          <p data-i18n="exp.lear.d2">Inspección de cordones de soldadura y remaches; inspección de material retrabajado.</p>
+        </article>
+        <article class="exp-card">
+          <header>
+            <h3 data-i18n="exp.presidencia.title">Presidencia Municipal</h3>
+            <span class="exp-role" data-i18n="exp.presidencia.role">Capturista de datos</span>
+            <time>May 2017 — Ago 2017</time>
+          </header>
+          <p data-i18n="exp.presidencia.desc">Atención a clientes y entrega de beneficios de programas de apoyo.</p>
+        </article>
+        <article class="exp-card">
+          <header>
+            <h3 data-i18n="exp.dif.title">DIF Municipal</h3>
+            <span class="exp-role" data-i18n="exp.dif.role">Captura de datos</span>
+            <time>Feb 2018 — Jun 2018</time>
+          </header>
+          <p data-i18n="exp.dif.desc">Atención a clientes, llenado de papelería y entrega de tarjetas del programa 65 y más.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tecnologías -->
+    <section class="section" id="tecnologias">
+      <div class="section-head">
+        <h2 data-i18n="tech.title">Tecnologías que domino</h2>
+        <p data-i18n="tech.sub">Stack utilizado en proyectos reales</p>
+      </div>
+      <div class="tech-bands">
+        <div>
+          <h3 data-i18n="tech.web">Web</h3>
+          <p>HTML5 · CSS3 · JavaScript · PHP</p>
+        </div>
+        <div>
+          <h3 data-i18n="tech.data">Datos</h3>
+          <p>MySQL · Modelado de BD</p>
+        </div>
+        <div>
+          <h3 data-i18n="tech.mobile">Móvil / IoT</h3>
+          <p>Android Studio · Cordova · Arduino · IoT</p>
+        </div>
+        <div>
+          <h3 data-i18n="tech.tools">Herramientas</h3>
+          <p>Git · Apache · Office · FCM / Web Push</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portafolio -->
+    <section class="section section-alt" id="portafolio">
+      <div class="section-head">
+        <h2 data-i18n="folio.title">Portafolio de proyectos</h2>
+        <p data-i18n="folio.sub">Sistemas desarrollados y en evolución</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-media">
+            <img
+              src="assets/proyectos/notaria.jpg"
+              alt="Captura del sistema Notaría"
+              width="640"
+              height="400"
+              onerror="this.style.display='none'; this.nextElementSibling.hidden=false;"
+            />
+            <div class="photo-placeholder project-ph" hidden>
+              <span data-i18n="folio.shotPending">Captura pendiente</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 data-i18n="folio.notaria.title">Sistema Notaría 6 y 26</h3>
+            <p data-i18n="folio.notaria.desc">
+              Plataforma web para gestión documental de notaría: folios, estatus, reportes,
+              alertas por plazo, notificaciones push y aplicación Android (Cordova).
+            </p>
+            <ul class="tags">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>JavaScript</li>
+              <li>Cordova</li>
+              <li>PWA / Push</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-media">
+            <img
+              src="assets/proyectos/escuela.jpg"
+              alt="Captura del sistema Escuela"
+              width="640"
+              height="400"
+              onerror="this.style.display='none'; this.nextElementSibling.hidden=false;"
+            />
+            <div class="photo-placeholder project-ph" hidden>
+              <span data-i18n="folio.shotPending">Captura pendiente</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 data-i18n="folio.escuela.title">Escuela — Control de grupo</h3>
+            <p data-i18n="folio.escuela.desc">
+              Sistema escolar para control de grupo: asistencia, calificaciones, actividades,
+              calendario escolar, boletas y reportes para dirección.
+            </p>
+            <ul class="tags">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>JavaScript</li>
+              <li>APIs</li>
+              <li>HTML/CSS</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+      <div class="section-head">
+        <h2 data-i18n="contact.title">Contacto</h2>
+        <p data-i18n="contact.sub">Escríbeme o visita mi ubicación</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <ul class="contact-list">
+            <li>
+              <span data-i18n="contact.phone">Teléfono</span>
+              <a href="tel:+528781376976">878 137 69 76</a>
+            </li>
+            <li>
+              <span data-i18n="contact.email">Correo</span>
+              <a href="mailto:jangelesparza031299@gmail.com">jangelesparza031299@gmail.com</a>
+            </li>
+            <li>
+              <span data-i18n="contact.address">Dirección</span>
+              <address>Chihuahua, Col. Buena Vista Sur, Piedras Negras, Coahuila</address>
+            </li>
+          </ul>
+          <div class="social">
+            <p data-i18n="contact.social">Redes sociales</p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="mailto:jangelesparza031299@gmail.com">Email</a>
+            </div>
+          </div>
+          <div class="map-wrap">
+            <iframe
+              title="Google Maps — Piedras Negras, Coahuila"
+              src="https://www.google.com/maps?q=Piedras+Negras,+Coahuila,+Mexico&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3 data-i18n="form.title">Formulario de contacto</h3>
+          <label>
+            <span data-i18n="form.name">Nombre</span>
+            <input type="text" name="name" required autocomplete="name" />
+          </label>
+          <label>
+            <span data-i18n="form.email">Correo electrónico</span>
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label>
+            <span data-i18n="form.subject">Asunto</span>
+            <input type="text" name="subject" required />
+          </label>
+          <label>
+            <span data-i18n="form.message">Mensaje</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary" data-i18n="form.send">Enviar mensaje</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>José Angel Esparza Gonzalez</strong>
+        <p data-i18n="footer.tag">Portafolio profesional — Ingeniería en Desarrollo y Gestión de Software</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#inicio" data-i18n="nav.home">Inicio</a>
+        <a href="#portafolio" data-i18n="nav.portfolio">Portafolio</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <p class="footer-copy">© <span id="year"></span> José Esparza. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
